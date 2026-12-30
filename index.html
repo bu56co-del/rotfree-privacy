@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — RotFree (戒手癢) | YAKA310 Studio</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8faf9;
+      --card: #ffffff;
+      --fg: #182320;
+      --muted: #52635e;
+      --accent: #0f766e;
+      --border: #d9e4e0;
+      --note-bg: #eef7f5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101614;
+        --card: #17201d;
+        --fg: #eaf2ef;
+        --muted: #a3b5af;
+        --accent: #5eead4;
+        --border: #263530;
+        --note-bg: #142824;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang HK", "Noto Sans TC", sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    header {
+      margin-bottom: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .eyebrow {
+      font-size: 0.85rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 6px 0 10px;
+      font-size: 1.9rem;
+      line-height: 1.25;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .lang-nav {
+      display: flex;
+      gap: 12px;
+      margin: 18px 0 28px;
+      flex-wrap: wrap;
+    }
+    .lang-nav a {
+      text-decoration: none;
+      padding: 6px 14px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--fg);
+      font-size: 0.92rem;
+      background: var(--card);
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 1.35rem;
+    }
+    h3 {
+      margin-top: 22px;
+      margin-bottom: 8px;
+      font-size: 1.05rem;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .callout {
+      background: var(--note-bg);
+      border-left: 3px solid var(--accent);
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 0.94rem;
+      margin: 14px 0;
+    }
+    a { color: var(--accent); }
+    footer {
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-align: center;
+      margin-top: 32px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">YAKA310 Studio · Product Privacy Notice</div>
+      <h1>Privacy Policy — RotFree <span style="white-space:nowrap">(戒手癢)</span></h1>
+      <div class="meta">
+        Package: <code>com.yaka310.rotfree</code> · Operator: YAKA310 Studio · Contact: <a href="mailto:support@yaka310.com">support@yaka310.com</a><br />
+        Effective date / 生效日期: 31 December 2026 · General Studio Policy: <a href="https://yaka310.com/privacy/">https://yaka310.com/privacy/</a>
+      </div>
+    </header>
+
+    <nav class="lang-nav" aria-label="Language">
+      <a href="#en">English</a>
+      <a href="#zh-hant">繁體中文</a>
+    </nav>
+
+    <section id="en" lang="en">
+      <h2>English</h2>
+      <p>
+        This Product Privacy Notice explains how <strong>RotFree</strong> (<code>com.yaka310.rotfree</code>), published by <strong>YAKA310 Studio</strong>, handles information on Android.
+        RotFree helps you pause for five seconds before opening apps you select.
+      </p>
+
+      <h3>1. Data Processed Locally on Your Device</h3>
+      <ul>
+        <li><strong>Launchable app list &amp; foreground switch detection:</strong> RotFree reads the names and icons of launcher-accessible apps on your device so you can choose which apps to pause. Monitoring is off until you turn it on in RotFree and grant <em>Usage Access</em> and <em>Display Over Other Apps</em> in Android Settings. While it is on, a foreground service with an ongoing notification checks on your device which app is open, so it can show the five-second pause. If you leave monitoring on, it can resume after a restart, or Android may ask you to tap a notification to resume it.</li>
+        <li><strong>Audio mode check during calls:</strong> RotFree checks device audio mode locally to avoid interrupting active phone calls. It does not request microphone, camera, contacts, location, or call-recording permissions.</li>
+        <li><strong>Local preferences &amp; automatic 30-day cleanup of daily counts:</strong> Your selected apps, cooldown timers, daily open counts, light/dark theme preference, and custom pause prompts are stored only on your device (with Android cloud backup disabled) and are not uploaded to YAKA310 Studio servers. When the monitoring service starts, daily open-count records older than 30 days and expired cooldown records are automatically cleaned up on your device.</li>
+        <li><strong>No AccessibilityService or broad package inventory permission:</strong> RotFree does not use Android <code>AccessibilityService</code> and does not request <code>QUERY_ALL_PACKAGES</code>.</li>
+      </ul>
+
+      <h3>2. No Ads and No Advertising ID</h3>
+      <p>
+        RotFree does not display advertisements, does not include advertising SDKs, and does not request or use the Android Advertising ID (<code>AD_ID</code>).
+      </p>
+
+      <h3>3. Optional In-App Purchases &amp; Billing Verification</h3>
+      <div class="callout">
+        <strong>When purchases are turned off:</strong> In versions where in-app purchases are not available, RotFree does not transmit purchase tokens or entitlement verification requests to YAKA310 Studio servers.
+      </div>
+      <p>
+        When optional in-app purchases or subscriptions are enabled, transactions are processed through <strong>Google Play Billing</strong> with no third-party billing mediation SDK.
+        When billing verification is enabled and you make a purchase, restore purchases, or sync entitlement status, RotFree transmits the following over encrypted HTTPS to YAKA310 Studio's verification backend:
+      </p>
+      <ul>
+        <li>Google Play purchase token (<code>purchaseToken</code>), product ID (<code>productId</code>), and order ID (<code>orderId</code>);</li>
+        <li>A randomly generated installation identifier (<code>obfuscatedAccountId</code>) used to check and restore purchase status without requiring a studio account login.</li>
+      </ul>
+      <p>
+        Payment processing, billing details, and receipts are handled by Google Play under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. We do not collect or store credit card numbers or Google account passwords.
+        Google Play Billing Library and bundled Google Play Services components may process service-level diagnostic or operational data according to Google's policies.
+      </p>
+
+      <h3>4. Your Controls, Retention &amp; Deletion Inquiries</h3>
+      <ul>
+        <li><strong>Stopping monitoring &amp; deleting on-device data:</strong> Turn off monitoring in RotFree at any time. You can also revoke <em>Usage Access</em> or <em>Display Over Other Apps</em> in Android System Settings. To delete all locally stored data, clear RotFree's app storage or uninstall RotFree in Android Settings.</li>
+        <li><strong>Purchase verification records (only when purchases are enabled):</strong> We keep the records listed in section 3 for as long as they are needed to confirm your purchase, handle renewals and refunds, and prevent the same purchase from being used twice. They are not deleted automatically after a fixed period. To ask for access or deletion, email <a href="mailto:support@yaka310.com">support@yaka310.com</a> with your Google Play order ID. We review each request individually and will tell you if a record must be kept, for example while a subscription is active.</li>
+      </ul>
+
+      <h3>5. Children's Privacy</h3>
+      <p>
+        RotFree is not directed to children under 13 (or the equivalent minimum age in your jurisdiction), and we do not knowingly collect personal information from children.
+      </p>
+
+      <h3>6. Changes to This Policy &amp; Contact</h3>
+      <p>
+        We may update this notice when app features or applicable requirements change, and will update the effective date at the top of this page. For questions or privacy requests, email YAKA310 Studio at <a href="mailto:support@yaka310.com">support@yaka310.com</a>.
+        See also our general studio privacy policy at <a href="https://yaka310.com/privacy/">https://yaka310.com/privacy/</a>.
+      </p>
+    </section>
+
+    <section id="zh-hant" lang="zh-Hant">
+      <h2>繁體中文</h2>
+      <p>
+        本產品私隱權聲明說明由 <strong>YAKA310 Studio</strong> 發行的 Android 應用程式 <strong>RotFree（戒手癢）</strong>（套件名稱：<code>com.yaka310.rotfree</code>）如何處理資料。
+        RotFree 協助你在打開選定應用程式前先停下來深呼吸五秒。
+      </p>
+
+      <h3>1. 僅於裝置本機處理的資料</h3>
+      <ul>
+        <li><strong>可啟動 App 清單與前景切換偵測：</strong>RotFree 讀取裝置上可由桌面啟動的應用程式名稱與圖示，供你選擇要提醒的 App。監察預設為關閉；你在 RotFree 開啟監察，並在 Android 系統設定授予「使用情況存取」及「顯示在其他應用程式上層」權限後，才會開始。開啟期間，前景服務會顯示持續通知，並在本機查看目前開啟的 App，以便顯示五秒停頓畫面。如果你保持監察開啟，手機重新開機後可自動恢復，或由 Android 要求你點按通知恢復。</li>
+        <li><strong>通話避讓檢查：</strong>RotFree 僅於本機檢查音訊模式以避免打斷通話，不會要求麥克風、相機、聯絡人、位置或通話錄音權限。</li>
+        <li><strong>本機設定與每日次數逾 30 天自動清理：</strong>你的選定清單、放行冷卻時間、每日開啟次數、深淺主題與自訂語錄僅儲存在裝置本機（並已停用 Android 雲端自動備份），不會上傳至 YAKA310 Studio 伺服器。監察服務啟動時，會自動清理裝置本機中超過 30 天的每日開啟次數紀錄及已過期的冷卻紀錄。</li>
+        <li><strong>不使用無障礙服務或全域套件清單權限：</strong>RotFree 不使用 Android <code>AccessibilityService</code>，亦不要求 <code>QUERY_ALL_PACKAGES</code>。</li>
+      </ul>
+
+      <h3>2. 無廣告及不使用廣告 ID</h3>
+      <p>
+        RotFree 不顯示任何廣告、不含廣告 SDK，亦不要求或使用 Android 廣告 ID（<code>AD_ID</code>）。
+      </p>
+
+      <h3>3. 可選應用程式內購買與交易驗證</h3>
+      <div class="callout">
+        <strong>未開放購買時：</strong>在未開放應用程式內購買的版本中，RotFree 不會向 YAKA310 Studio 伺服器傳送購買憑證或權益驗證請求。
+      </div>
+      <p>
+        當啟用可選應用程式內購買或訂閱時，交易會透過官方 <strong>Google Play Billing</strong> 處理，不含第三方計費中介 SDK。
+        在啟用計費驗證且你進行購買、恢復購買或同步權益狀態時，RotFree 會透過加密 HTTPS 連線向 YAKA310 Studio 驗證後端傳送以下必要資料：
+      </p>
+      <ul>
+        <li>Google Play 產生的購買憑證（<code>purchaseToken</code>）、商品識別碼（<code>productId</code>）及訂單編號（<code>orderId</code>）；</li>
+        <li>一組隨機產生的安裝識別碼（<code>obfuscatedAccountId</code>），供免建立帳號即可核對與恢復購買狀態。</li>
+      </ul>
+      <p>
+        付款方式、帳單地址與發票均由 Google Play 依 <a href="https://policies.google.com/privacy">Google 隱私權政策</a> 處理；我們不收集亦不儲存信用卡號碼或 Google 帳戶密碼。
+        Google Play Billing 程式庫及其隨附之 Google Play 服務元件可能會依 Google 政策處理服務層級診斷或運作資料。
+      </p>
+
+      <h3>4. 你的控制權、資料清理與查詢方式</h3>
+      <ul>
+        <li><strong>停止監察與刪除本機資料：</strong>你可隨時在 RotFree 內關閉監察，亦可在 Android 系統設定撤銷「使用情況存取」或「顯示在其他應用程式上層」權限。如需刪除所有本機資料，請在 Android 系統設定清除 RotFree 儲存空間或解除安裝應用程式。</li>
+        <li><strong>購買驗證紀錄（僅於開放購買後）：</strong>第 3 節所列紀錄會在確認購買、處理續訂與退款，以及防止同一購買被重複使用所需的期間內保存，不會在固定期限後自動刪除。如需查閱或刪除，請附上 Google Play 訂單編號，電郵至 <a href="mailto:support@yaka310.com">support@yaka310.com</a>。我們會逐一處理；如紀錄必須保留（例如訂閱仍然有效），會向你說明。</li>
+      </ul>
+
+      <h3>5. 兒童私隱</h3>
+      <p>
+        RotFree 並非針對 13 歲以下兒童（或當地法規所定之同等最低年齡以下人士）設計，我們不會明知而收集兒童的個人資料。
+      </p>
+
+      <h3>6. 條款更新與聯絡方式</h3>
+      <p>
+        當應用程式功能或適用規範有所變更時，我們可能會更新本私隱權聲明，並同步更新頁面頂部的生效日期。如有任何疑問或私隱請求，請電郵聯絡 YAKA310 Studio：<a href="mailto:support@yaka310.com">support@yaka310.com</a>。
+        亦可參閱工作室通用私隱權政策：<a href="https://yaka310.com/privacy/">https://yaka310.com/privacy/</a>。
+      </p>
+    </section>
+
+    <footer>
+      © 2026 YAKA310 Studio · RotFree (<code>com.yaka310.rotfree</code>)
+    </footer>
+  </main>
+</body>
+</html>
